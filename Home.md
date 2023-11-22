@@ -44,10 +44,11 @@ define game_load():
     hole join joystick(1)
 
 define game_loop():
-    while c_one outside hole:
+    if c_one outside hole:
         if c_one intersects c_two:
             c_one scale 0.9
-    c_one join hole
+    else:
+        c_one join hole
 
 define game_draw():
     game_show_all()
