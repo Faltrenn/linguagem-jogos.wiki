@@ -10,6 +10,7 @@ Linguagem destinada ao desenvolvimento de jogos com possibilidade de expressão 
 Típos primitivos
 ----------------
 
+  1. escalar
   1. ponto 2D
   1. vetor 2D
   1. ponto 3D
@@ -17,7 +18,7 @@ Típos primitivos
   1. círculo
   1. retangulo
   1. esfera
-  1. paralelogramo
+  1. paralelepípedo
 
 Operadores nativos
 ------------------
