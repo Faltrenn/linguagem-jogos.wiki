@@ -1,7 +1,7 @@
 Introduction
 ============
 
-Linguagem destinada ao desenvolvimento de jogos com possibilite expressão clara e sucinta dos seguintes conceitos:
+Linguagem destinada ao desenvolvimento de jogos com possibilidade de expressão clara e sucinta dos seguintes conceitos:
 
   1. Modelagem Física
   1. Computação Gráfica
