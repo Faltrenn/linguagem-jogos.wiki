@@ -28,6 +28,34 @@ Operadores nativos
   1. força
   1. trajeto
 
+Exemplo
+-------
+
+```python
+scalar x(0), y(0), r(1.5)
+point o(x, y)
+circle c_one(o, r)
+circle c_two(point(2, 2), 2.5)
+rectangle hole(point(-2, -1), point(2, 1))
+
+define game_load():
+    c_two interacts (hole)
+    hole join joystick(1)
+
+define game_loop():
+    while c_one outside hole:
+        if c_one intersects c_two:
+            c_one scale 0.9
+    c_one join hole
+
+define game_draw():
+    show_all()
+```
+
+Cria-se dois círculos `c_one` e `c_two` e um retangulo `hole`.
+No procedimento `game_load()` define-se que o círculo `c_two` irá interagir com o retangulo `hole`.
+Essa interação significa que antes de cada iteração do `game_loop()`, se houver colisão entre `c_two` e `hole`, a posição de `c_two` é atualizada com base na posição e velicidade de `hole`.
+
 Inspirações
 -----------
 
