@@ -1,5 +1,4 @@
-Introduction
-============
+# Introduction
 
 Linguagem destinada ao desenvolvimento de jogos com possibilidade de expressão clara e sucinta dos seguintes conceitos:
 
@@ -7,8 +6,7 @@ Linguagem destinada ao desenvolvimento de jogos com possibilidade de expressão 
   1. Computação Gráfica
   1. Inteligência Artificial
 
-Típos primitivos
-----------------
+## Típos primitivos
 
   1. escalar
   1. ponto 2D
@@ -20,8 +18,7 @@ Típos primitivos
   1. esfera
   1. paralelepípedo
 
-Operadores nativos
-------------------
+## Operadores nativos
 
   1. rotação
   1. escala
@@ -29,10 +26,9 @@ Operadores nativos
   1. força
   1. trajeto
 
-Exemplo
--------
+## Exemplo
 
-```python
+```
 scalar x(0), y(0), r(1.5)
 point o(x, y)
 circle c_one(o, r)
@@ -69,8 +65,7 @@ No momento em que `c_one` está inserido em `hole`, a posição de `c_one` é as
 No procedimento `game_draw()`, define-se que todos os elementos gráficos serão exibidos através da chamada `game_show_all()`.
 Em seguida, verica-se de `c_one` está associado à `hole` e, em caso afirmativo, retira-se `c_one` da exibição do próximo quadro.
 
-Inspirações
------------
+## Inspirações
 
   1. Jai
   1. GD Script
