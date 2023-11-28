@@ -32,7 +32,7 @@ Linguagem destinada ao desenvolvimento de jogos com possibilidade de expressão 
 scalar x(0), y(0), r(1.5)
 point o(x, y)
 circle c_one(o, r)
-circle c_two(point(2, 2), 2.5)
+circle c_two(point(2, 2), scalar(2.5))
 rectangle hole(point(-2, -1), point(2, 1))
 
 define game_load():
